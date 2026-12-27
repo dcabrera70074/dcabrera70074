@@ -1,7 +1,7 @@
 
 
 <h1 align="center">Hi, I'm Derick Cabrera 👋</h1>
-<h3 align="center">I turn products into sales, and ideas into clean websites</h3>![Profile views](https://komarev.com/ghpvc/?username=dcabrera70074&label=Profile%20views&color=0e75b6&style=flat)
+
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141321,50:6f42c1,100:fe428e&height=140&section=header&animation=fadeIn" width="100%" />
