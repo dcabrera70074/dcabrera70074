@@ -1,6 +1,5 @@
 
 
-<h1 align="center">Hi, I'm Derick Cabrera 👋</h1>
 
 
 <p align="center">
